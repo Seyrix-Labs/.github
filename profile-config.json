@@ -1,0 +1,22 @@
+{
+  "organization": "Seyrix-Labs",
+  "featured": [
+    "Seyrix-Linux",
+    "MusicPill",
+    "seyrix-browser",
+    "minecraft-launcher"
+  ],
+  "excluded": [
+    ".github"
+  ],
+  "fallback_descriptions": {
+    "Elandra": "Experimental browser project.",
+    "Seyrix-Language": "Native-compiled programming language design project."
+  },
+  "descriptions": {
+    "Seyrix-Linux": "Arch Linux-based operating system with a native Wayland compositor and desktop shell; under development.",
+    "MusicPill": "Customizable floating music widget for Windows with artwork, playback details, and media controls.",
+    "minecraft-launcher": "Windows Minecraft launcher with instance management, Fabric and Modrinth integration, and Java runtime management.",
+    "seyrix-browser": "Rust desktop browser with a native interface and embedded platform web engine."
+  }
+}

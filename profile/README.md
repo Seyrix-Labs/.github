@@ -27,7 +27,8 @@ Systems software and desktop tools created through curiosity, experimentation, a
 
 | Project | About | Language | Latest release | Latest prerelease |
 | :--- | :--- | :--- | :--- | :--- |
-| [Elandra](https://github.com/Seyrix-Labs/Elandra) | Experimental browser project. | — | No stable release yet | — |
+| [Elandra](https://github.com/Seyrix-Labs/Elandra) | Experimental browser project. | Python | No stable release yet | — |
+| [Seyrix](https://github.com/Seyrix-Labs/Seyrix) | Independent x86-64 operating system: freestanding C17 kernel and Windows-native toolchain | C | No stable release yet | — |
 | [Seyrix-Language](https://github.com/Seyrix-Labs/Seyrix-Language) | Native-compiled programming language design project. | — | No stable release yet | — |
 | [Veyra](https://github.com/Seyrix-Labs/Veyra) | Experimental desktop shell for Niri, Arch Linux | — | No stable release yet | — |
 

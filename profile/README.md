@@ -18,7 +18,7 @@ Systems software and desktop tools created through curiosity, experimentation, a
 
 | Project | About | Language | Latest release | Latest prerelease |
 | :--- | :--- | :--- | :--- | :--- |
-| [Seyrix-Linux](https://github.com/Seyrix-Labs/Seyrix-Linux) | Arch Linux-based operating system with a native Wayland compositor and desktop shell; under development. | — | No stable release yet | — |
+| [Seyrix-Linux](https://github.com/Seyrix-Labs/Seyrix-Linux) | Arch Linux-based operating system with a native Wayland compositor and desktop shell; under development. | C | No stable release yet | — |
 | [MusicPill](https://github.com/Seyrix-Labs/MusicPill) | Customizable floating music widget for Windows with artwork, playback details, and media controls. | C&#35; | [v1.0.0](https://github.com/Seyrix-Labs/MusicPill/releases/tag/v1.0.0) (2026-12-09) | — |
 | [seyrix-browser](https://github.com/Seyrix-Labs/seyrix-browser) | Rust desktop browser with a native interface and embedded platform web engine. | Rust | [v0.1.0](https://github.com/Seyrix-Labs/seyrix-browser/releases/tag/v0.1.0) (2026-12-18) | — |
 | [minecraft-launcher](https://github.com/Seyrix-Labs/minecraft-launcher) | Windows Minecraft launcher with instance management, Fabric and Modrinth integration, and Java runtime management. | Kotlin | [v2.1.8](https://github.com/Seyrix-Labs/minecraft-launcher/releases/tag/v2.1.8) (2026-12-14) | — |

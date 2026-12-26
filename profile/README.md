@@ -20,13 +20,13 @@ Systems software and desktop tools created through curiosity, experimentation, a
 | :--- | :--- | :--- | :--- | :--- |
 | [Seyrix-Linux](https://github.com/Seyrix-Labs/Seyrix-Linux) | Arch Linux-based operating system with a native Wayland compositor and desktop shell; under development. | C | No stable release yet | — |
 | [MusicPill](https://github.com/Seyrix-Labs/MusicPill) | Customizable floating music widget for Windows with artwork, playback details, and media controls. | C&#35; | [v1.0.0](https://github.com/Seyrix-Labs/MusicPill/releases/tag/v1.0.0) (2026-12-09) | — |
-| [seyrix-browser](https://github.com/Seyrix-Labs/seyrix-browser) | Rust desktop browser with a native interface and embedded platform web engine. | Rust | [v0.1.0](https://github.com/Seyrix-Labs/seyrix-browser/releases/tag/v0.1.0) (2026-12-18) | — |
 | [minecraft-launcher](https://github.com/Seyrix-Labs/minecraft-launcher) | Windows Minecraft launcher with instance management, Fabric and Modrinth integration, and Java runtime management. | Kotlin | [v2.1.8](https://github.com/Seyrix-Labs/minecraft-launcher/releases/tag/v2.1.8) (2026-12-14) | — |
 
 ## Other projects
 
 | Project | About | Language | Latest release | Latest prerelease |
 | :--- | :--- | :--- | :--- | :--- |
+| [Blaze](https://github.com/Seyrix-Labs/Blaze) | Seyrix Browser — a Rust desktop browser with an egui chrome and embedded WebView2 | Rust | [v0.1.0](https://github.com/Seyrix-Labs/Blaze/releases/tag/v0.1.0) (2026-12-18) | — |
 | [Elandra](https://github.com/Seyrix-Labs/Elandra) | Experimental browser project. | Python | No stable release yet | — |
 | [Orbit](https://github.com/Seyrix-Labs/Orbit) | A lightweight, high-performance native Linux file manager built with C++23 and Qt 6, designed around reliability, responsiveness, and the Seyrix Cosmic Design Language. | C++ | No stable release yet | — |
 | [Seyrix](https://github.com/Seyrix-Labs/Seyrix) | Independent x86-64 operating system: freestanding C17 kernel and Windows-native toolchain | C | No stable release yet | — |
